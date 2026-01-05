@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>След колко време да се притесня?</title>
+<meta name="theme-color" content="#00bcd4">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <h1>След колко време да се притесня?</h1>
+
+  <label>Избери симптоми:</label>
+  <div id="symptom-container" class="checkbox-container"></div>
+
+  <label for="time">Време:</label>
+  <input type="number" id="time" placeholder="От колко часа/дни?" min="0">
+
+  <select id="unit">
+    <option value="hours">часа</option>
+    <option value="days">дни</option>
+  </select>
+
+  <button id="checkBtn">Провери</button>
+
+  <div id="output"></div>
+
+  <div class="note">
+    Инструментът е с информационна цел и не замества лекарска преценка.
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js')
+    .then(() => console.log('Service Worker регистриран успешно'))
+    .catch(err => console.log('Service Worker грешка:', err));
+}
+</script>
+</body>
+</html>

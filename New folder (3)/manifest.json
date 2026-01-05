@@ -1,0 +1,21 @@
+{
+  "short_name": "HealthCheck",
+  "name": "След колко време да се притесня?",
+  "icons": [
+    {
+      "src": "icon.html",
+      "type": "text/html",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icon.html",
+      "type": "text/html",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#00bcd4",
+  "background_color": "#e0f7fa"
+}
